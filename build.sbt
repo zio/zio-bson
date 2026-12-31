@@ -4,7 +4,7 @@ inThisBuild(
   List(
     name               := "ZIO Bson",
     organization       := "dev.zio",
-    zioVersion         := "2.1.28",
+    zioVersion         := "2.2.0",
     ciEnabledBranches  := Seq("main"),
     crossScalaVersions := Seq(scala213.value, scala3.value),
     scalaVersion       := scala213.value,
